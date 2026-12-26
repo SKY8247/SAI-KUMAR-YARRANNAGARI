@@ -43,20 +43,29 @@ MCA graduate turning data into clear insights through cleaning, analysis, visual
 
 ## 🚀 Featured Projects
 
-### 📈 [Deloitte Data Analytics Virtual Experience](projects/deloitte-data-analytics/README.md)
-Exploratory data analysis, customer risk profiling, and delinquency trend analysis with Power BI dashboards.
+### 📊 [Sales Performance Analysis](projects/sales-performance-analysis/README.md)
+240 sample orders analysed for revenue, average order value, best category/region/product, and monthly trends.
+**Python • Pandas • Matplotlib**
 
-**Tools:** Python • SQL • Power BI • Excel
+### 🛒 [E-Commerce SQL Analysis](projects/ecommerce-sql-analysis/README.md)
+Business questions answered with JOINs, GROUP BY, CTEs, window functions, and customer segmentation.
+**SQL • SQLite • MySQL/PostgreSQL-ready queries**
+
+### 🏦 [Loan Delinquency & Risk Analysis](projects/loan-delinquency-risk-analysis/README.md)
+300 sample loan accounts segmented by credit score, income, and employment to find delinquency risk.
+**Python • Pandas • Matplotlib**
+
+### 📈 [Deloitte Data Analytics Virtual Experience](projects/deloitte-data-analytics/README.md)
+EDA, customer risk profiling, delinquency trends, and Power BI dashboards.
+**Python • SQL • Power BI • Excel**
 
 ### ₿ [Cryptocurrency Transactions Analysis](projects/cryptocurrency-transactions-analysis/README.md)
-Cleaned, explored, and visualized cryptocurrency transaction data to understand transaction patterns.
-
-**Tools:** Python • SQL • Pandas • Matplotlib
+180 sample transactions analysed by coin, buy/sell value, and daily transaction value.
+**Python • Pandas • Matplotlib**
 
 ### 🎓 [Student Management System](projects/student-management-system/README.md)
-A Python and SQL project to add, update, and delete student records.
-
-**Tools:** Python • SQL
+CRUD application to add, update, delete, and view student records.
+**Python • SQLite • SQL**
 
 ---
 

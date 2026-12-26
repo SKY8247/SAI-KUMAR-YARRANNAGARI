@@ -1,23 +1,19 @@
-<div align="center">
-
 # 🎓 Student Management System
 
-A simple project to manage student records.
+A Python + SQLite CRUD project to manage student records.
 
-</div>
-
----
-
-## 📌 What I Did
-
+## ✨ Features
 - Add student
 - Update student
 - Delete student
+- View all students
 
-## 🛠️ Tools Used
+## 🛠️ Tools
+Python • SQLite • SQL
 
-**Python • SQL**
-
----
+## ▶️ How to Run
+```bash
+python student_management.py
+```
 
 [⬅️ Back to Profile](../../README.md)
