@@ -41,31 +41,36 @@ MCA graduate turning data into clear insights through cleaning, analysis, visual
 
 ---
 
-## 🚀 Featured Projects
+## 📂 Project Section
+
+| # | Project | Tools | What It Shows |
+|---|---|---|---|
+| 1 | [📈 Deloitte Data Analytics](projects/deloitte-data-analytics/README.md) | Python, SQL, Power BI | EDA, risk profiling, delinquency analysis |
+| 2 | [₿ Cryptocurrency Transactions Analysis](projects/cryptocurrency-transactions-analysis/README.md) | Python, SQL, Pandas | Buy/sell flow, wallet activity, volatility |
+| 3 | [📊 Sales Performance Analysis](projects/sales-performance-analysis/README.md) | Python, Pandas, Matplotlib | Revenue, category, region, product insights |
+| 4 | [🛒 E-Commerce SQL Analysis](projects/ecommerce-sql-analysis/README.md) | SQL | JOIN, GROUP BY, CTE, window functions |
+| 5 | [🏦 Loan Delinquency & Risk Analysis](projects/loan-delinquency-risk-analysis/README.md) | Python, Pandas | Credit risk segments, delinquency rate |
+| 6 | [🎓 Student Management System](projects/student-management-system/README.md) | Python, SQLite, SQL | CRUD operations |
+
+### 📈 [Deloitte Data Analytics Virtual Experience](projects/deloitte-data-analytics/README.md)
+Customer risk profiling and delinquency analysis with Python EDA, SQL queries, and Power BI DAX dashboard measures.
+**Key result (sample data):** High Risk customers 42.2% delinquent vs Low Risk 11.3%.
+
+### ₿ [Cryptocurrency Transactions Analysis](projects/cryptocurrency-transactions-analysis/README.md)
+500 sample transactions across BTC, ETH, SOL, ADA, and XRP — coin value, buy/sell flow, monthly trend, wallet activity, and volatility.
+**Key result (sample data):** BTC highest value at $1,126,746 (51.8% share).
 
 ### 📊 [Sales Performance Analysis](projects/sales-performance-analysis/README.md)
 240 sample orders analysed for revenue, average order value, best category/region/product, and monthly trends.
-**Python • Pandas • Matplotlib**
 
 ### 🛒 [E-Commerce SQL Analysis](projects/ecommerce-sql-analysis/README.md)
-Business questions answered with JOINs, GROUP BY, CTEs, window functions, and customer segmentation.
-**SQL • SQLite • MySQL/PostgreSQL-ready queries**
+Business questions answered with JOINs, GROUP BY, HAVING, CTEs, window functions, and customer segmentation.
 
 ### 🏦 [Loan Delinquency & Risk Analysis](projects/loan-delinquency-risk-analysis/README.md)
 300 sample loan accounts segmented by credit score, income, and employment to find delinquency risk.
-**Python • Pandas • Matplotlib**
-
-### 📈 [Deloitte Data Analytics Virtual Experience](projects/deloitte-data-analytics/README.md)
-EDA, customer risk profiling, delinquency trends, and Power BI dashboards.
-**Python • SQL • Power BI • Excel**
-
-### ₿ [Cryptocurrency Transactions Analysis](projects/cryptocurrency-transactions-analysis/README.md)
-180 sample transactions analysed by coin, buy/sell value, and daily transaction value.
-**Python • Pandas • Matplotlib**
 
 ### 🎓 [Student Management System](projects/student-management-system/README.md)
 CRUD application to add, update, delete, and view student records.
-**Python • SQLite • SQL**
 
 ---
 
