@@ -1,12 +1,24 @@
-# Deloitte Data Analytics Virtual Experience
+<div align="center">
 
-Completed as part of the Deloitte Virtual Experience Program on Forage.
+# 📈 Deloitte Data Analytics Virtual Experience
 
-## What I did
+Completed as part of the **Deloitte Virtual Experience Program on Forage**.
+
+</div>
+
+---
+
+## 📌 What I Did
+
 - Performed exploratory data analysis (EDA)
-- Built risk profiles from the data
+- Built customer risk profiles from the data
 - Analysed delinquency trends
 - Created Power BI dashboards to present findings clearly
 
-## Tools used
-Python, SQL, Power BI, Excel
+## 🛠️ Tools Used
+
+**Python • SQL • Power BI • Excel**
+
+---
+
+[⬅️ Back to Profile](../../README.md)

@@ -1,10 +1,24 @@
-# Cryptocurrency Transactions Analysis
+<div align="center">
 
-## What I did
+# ₿ Cryptocurrency Transactions Analysis
+
+Analysing cryptocurrency transactions with **Python, SQL, and Pandas**.
+
+</div>
+
+---
+
+## 📌 What I Did
+
 - Cleaned and prepared cryptocurrency transaction data
 - Explored transaction patterns using Python and Pandas
 - Queried and analysed the data using SQL
 - Visualized the findings for reporting
 
-## Tools used
-Python, SQL, Pandas, Matplotlib, Jupyter Notebook
+## 🛠️ Tools Used
+
+**Python • SQL • Pandas • Matplotlib • Jupyter Notebook**
+
+---
+
+[⬅️ Back to Profile](../../README.md)

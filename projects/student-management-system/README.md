@@ -1,12 +1,23 @@
-# Student Management System
+<div align="center">
 
-A project to manage student data.
+# 🎓 Student Management System
 
-## Features
+A simple project to manage student records.
+
+</div>
+
+---
+
+## 📌 What I Did
+
 - Add student
 - Update student
 - Delete student
 
-## Tech stack
-- Python
-- SQL
+## 🛠️ Tools Used
+
+**Python • SQL**
+
+---
+
+[⬅️ Back to Profile](../../README.md)

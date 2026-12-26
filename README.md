@@ -1,26 +1,80 @@
-# Sai Kumar Yarrannagari
+<div align="center">
 
-MCA 2025 graduate and aspiring Data Analyst, open to fresher opportunities in Hyderabad, Bengaluru, and remote roles in India.
+# 👋 Hi, I'm Sai Kumar Yarrannagari
 
-## Skills
-- **Languages:** Python, SQL
-- **Databases:** MySQL, PostgreSQL, MongoDB (Basics)
-- **Libraries:** Pandas, Matplotlib
-- **Tools:** Power BI, Excel, Jupyter Notebook, VS Code, Git, GitHub
-- **Data work:** Data cleaning, exploratory data analysis, visualization, reporting, dashboards
-- **Generative AI:** Generative AI for data analytics, AI-assisted EDA, prompt engineering, verifying AI output
+### 📊 Data Analyst | Python • SQL • Power BI • Excel
 
-## Projects
-- [Deloitte Data Analytics Virtual Experience](projects/deloitte-data-analytics/README.md) — EDA, risk profiling, delinquency trends, Power BI dashboards
-- [Cryptocurrency Transactions Analysis](projects/cryptocurrency-transactions-analysis/README.md) — Python, SQL, Pandas
-- [Student Management System](projects/student-management-system/README.md) — Python, SQL, add/update/delete student records
+MCA graduate turning data into clear insights through cleaning, analysis, visualization, and dashboards.
 
-## Certifications
-- Deloitte Virtual Internship — Forage
-- Generative AI for Data Analytics — Udemy
-- Data Analysis with Python — Infosys Springboard
-- Tata GenAI Data Analytics — Forage
+**Open to fresher opportunities in Hyderabad, Bengaluru & Remote (India)**
 
-## Connect
-- LinkedIn: https://linkedin.com/in/sai-kumar-y-211823316/
-- GitHub: https://github.com/SKY8247
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sai-kumar-y-211823316/)
+[![GitHub](https://img.shields.io/badge/GitHub-SKY8247-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SKY8247)
+
+</div>
+
+---
+
+## 🛠️ Technical Skills
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+| Area | Skills |
+|---|---|
+| **Languages** | Python, SQL |
+| **Databases** | MySQL, PostgreSQL, MongoDB (Basics) |
+| **Libraries** | Pandas, Matplotlib |
+| **Tools** | Power BI, Excel, Jupyter Notebook, VS Code, Git, GitHub |
+| **Data Work** | Data Cleaning, EDA, Visualization, Reporting, Dashboards |
+| **Generative AI** | GenAI for Data Analytics, AI-Assisted EDA, Prompt Engineering, Verifying AI Output |
+
+---
+
+## 🚀 Featured Projects
+
+### 📈 [Deloitte Data Analytics Virtual Experience](projects/deloitte-data-analytics/README.md)
+Exploratory data analysis, customer risk profiling, and delinquency trend analysis with Power BI dashboards.
+
+**Tools:** Python • SQL • Power BI • Excel
+
+### ₿ [Cryptocurrency Transactions Analysis](projects/cryptocurrency-transactions-analysis/README.md)
+Cleaned, explored, and visualized cryptocurrency transaction data to understand transaction patterns.
+
+**Tools:** Python • SQL • Pandas • Matplotlib
+
+### 🎓 [Student Management System](projects/student-management-system/README.md)
+A Python and SQL project to add, update, and delete student records.
+
+**Tools:** Python • SQL
+
+---
+
+## 🏆 Certifications
+
+- ✅ Deloitte Virtual Internship — Forage
+- ✅ Generative AI for Data Analytics — Udemy
+- ✅ Data Analysis with Python — Infosys Springboard
+- ✅ Tata GenAI Data Analytics — Forage
+
+---
+
+## 🎯 Currently Looking For
+
+**Data Analyst / Associate Analyst / Python fresher roles** where I can apply Python, SQL, Power BI, and Excel to solve real business problems.
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+</div>
